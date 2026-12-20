@@ -1,0 +1,85 @@
+==========================================================================
+SAFEROUTE AI - PHASE 8: ACCIDENT DATASET VALIDATION REPORT
+==========================================================================
+Input Dataset Checked : D:\SafeRouteAi\dataset\Accident_india\AccidentsBig_final.csv
+Raw AccidentsBig.csv  : Not present on disk (pre-processed into AccidentsBig_final.csv)
+Total Input Rows      : 59,998
+Total Columns         : 30
+
+1. COORDINATE VALIDITY (India Boundary Check)
+--------------------------------------------------------------------------
+India Coarse BBox (6-37N, 68-98E) : 59,998 / 59,998 (100.00%)
+Inside Exact India ADM0 Polygon   : 59,567 (99.28%)
+Outside Exact India ADM0 Polygon  : 431 (0.72%)
+Inside India ADM0 + 2km Buffer    : 59,573 (99.29%)
+Outside India + 2km (Ocean/Abroad): 425 (0.71%)
+Invalid Coordinates Saved To      : accident_invalid_coordinates_report.csv
+
+2. INDIA AUTHENTICITY & PROVENANCE AUDIT
+--------------------------------------------------------------------------
+UK Local Authority Highway Codes  : 100.0% match UK GSS prefixes (E09/E08/E06/E10/EHE)
+UK LSOA Codes (E01/W01)           : 99.84% match UK LSOA prefixes
+Date Coverage                     : 2018-01-01 to 2018-12-31
+Speed Limit Distinct Values       : [10.0, 20.0, 30.0, 40.0, 50.0, 60.0, 70.0] (UK mph values)
+0.5-deg Cells with Accidents      : 803 (top 20 cells contain 96.91% of records)
+CRITICAL FINDING:
+  AccidentsBig_final.csv combines UK DfT STATS19 (2018) attributes with
+  synthetically assigned Indian coordinates (~58,800 clustered in ~15-20
+  city bounding boxes + ~1,198 scattered across the India bounding box,
+  425-431 of which land in the Arabian Sea, Bay of Bengal, or neighbors).
+  Treat historical risk derived from this dataset as a synthetic proxy
+  unless replaced with authentic Indian MoRTH / iRAD crash records.
+
+3. DUPLICATE RECORD AUDIT
+--------------------------------------------------------------------------
+  Exact full-row duplicates: 0
+  Duplicate Accident_Index: 0
+  Duplicate (latitude, longitude): 0
+  Duplicate (latitude, longitude, Date): 0
+  Duplicate (latitude, longitude, Date, Time): 0
+  Duplicate metadata signature (Date, Time, District, Speed_limit, Severity, Vehicles, Casualties): 69
+
+4. ACCIDENT SEVERITY DISTRIBUTION (UK STATS19 Coding: 1=Fatal, 2=Serious, 3=Slight)
+--------------------------------------------------------------------------
+  Code 1 (Fatal  ) | weight=5.0 | count=   634 ( 1.06%) | avg_casualties=1.85 | avg_vehicles=1.65
+  Code 2 (Serious) | weight=2.5 | count= 7,293 (12.24%) | avg_casualties=1.42 | avg_vehicles=1.64
+  Code 3 (Slight ) | weight=1.0 | count=51,640 (86.69%) | avg_casualties=1.30 | avg_vehicles=1.86
+  IMPORTANT: Code 1 (Fatal) is MOST severe; Code 3 (Slight) is LEAST severe.
+
+5. MISSING VALUES & SENTINEL (-1 / Unknown) AUDIT
+--------------------------------------------------------------------------
+Standard NaN cells across all columns : 0
+Time == '00:00' rows                  : 1
+Columns containing -1 sentinel missing values:
+  2nd_Road_Class                                : 19,808 (33.01%)
+  Junction_Control                              : 19,745 (32.91%)
+  Did_Police_Officer_Attend_Scene_of_Accident   :    162 (0.27%)
+  2nd_Road_Number                               :    148 (0.25%)
+  Road_Surface_Conditions                       :     50 (0.08%)
+  Pedestrian_Crossing-Physical_Facilities       :     16 (0.03%)
+  Pedestrian_Crossing-Human_Control             :     13 (0.02%)
+  Carriageway_Hazards                           :     10 (0.02%)
+  Special_Conditions_at_Site                    :      8 (0.01%)
+  Junction_Detail                               :      5 (0.01%)
+  LSOA_of_Accident_Location                     :     97 'Unknown' (0.16%)
+
+6. ROAD-SEGMENT MAPPING FEASIBILITY
+--------------------------------------------------------------------------
+Shillong Pilot BBox Accidents     : 0 (cannot enrich Shillong pilot)
+Meghalaya Approx BBox Accidents   : 0
+Shillong Edges File Present       : True
+OSM Snap Test (Kadapa [78.45, 14.64, 78.66, 14.82]):
+  Accidents=2599, OSM Edges=21619
+  Median dist=181.27m (IQR 71.48-346.07m)
+  <=50m: 18.74% | <=100m: 32.59% | <=250m: 62.64% | >500m: 12.0%
+
+7. EVALUATION OF AccidentsBig_final.csv PROCESSING
+--------------------------------------------------------------------------
+  Previous pipeline (clean_accident_dataset.py -> preprocess_datasets.py ->
+  handle_missing_values.py) removed empty rows, dropped NaN dates/coords,
+  and filled LSOA NaNs with 'Unknown'. However, three gaps remained:
+    (a) Coarse lat/lon bbox kept 431 out-of-India / ocean coordinates.
+    (b) STATS19 '-1' sentinel codes were left untouched as valid integers.
+    (c) Accident_Index was stored as float and severity coding (1>2>3) was undocumented.
+  Validated Output Written To: D:\SafeRouteAi\dataset\Accident_india\AccidentsBig_validated.csv
+==========================================================================

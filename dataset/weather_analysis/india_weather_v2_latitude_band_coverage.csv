@@ -1,0 +1,6 @@
+latitude_band,minimum_latitude,maximum_latitude,weather_grid_points
+Southern India,6.0,12.0,31
+South-Central India,12.0,19.0,62
+Central India,19.0,24.0,98
+Northern India,24.0,30.0,125
+Himalayan / Northern Border Region,30.0,38.0,46

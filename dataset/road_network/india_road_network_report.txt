@@ -1,0 +1,29 @@
+======================================================================
+SAFEROUTE AI - PHASE 11: INDIA-WIDE ROAD NETWORK REPORT
+======================================================================
+Source PBF               : D:\SafeRouteAi\dataset\OpenStreetMap\india-261218.osm.pbf
+Topological Road Nodes   : 1,106,688
+Contracted Road Edges    : 1,385,036
+Total Extracted Road Km  : 1,264,861.85 km
+Mean Static Road Risk    : 28.44
+Elapsed Time             : 1331.8 s
+
+Highway Class Distribution (Contracted Segments):
+highway
+tertiary          625896
+trunk             242812
+secondary         230548
+primary           201484
+trunk_link         28194
+motorway           22563
+primary_link       11079
+tertiary_link       9936
+secondary_link      7214
+motorway_link       5310
+
+Generated Artifacts:
+  Nodes Parquet : D:\SafeRouteAi\dataset\road_network\india_road_nodes.parquet
+  Edges Parquet : D:\SafeRouteAi\dataset\road_network\india_road_edges.parquet
+  Risk Parquet  : D:\SafeRouteAi\dataset\road_network\india_road_risk.parquet
+  CSR Graph NPZ : D:\SafeRouteAi\dataset\road_network\india_routing_graph.npz
+======================================================================

@@ -1,0 +1,10 @@
+metric,value
+input_rows,59998.0
+valid_india_exact_rows,59567.0
+invalid_outside_india_exact_rows,431.0
+valid_india_2km_buffer_rows,59573.0
+invalid_outside_india_2km_buffer_rows,425.0
+exact_duplicate_rows,0.0
+shillong_bbox_accidents,0.0
+uk_local_authority_pct,100.0
+uk_lsoa_pct,99.84

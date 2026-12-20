@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:where(:root:has(> head > meta[name="color-scheme"][content="dark"]) *, .force-dark *));
+
+:root {
+  color-scheme: light dark;
+
+  --bg-canvas-light: #eef2f7;
+  --bg-canvas-dark: #060a14;
+  --bg-glass-light: rgba(255, 255, 255, 0.86);
+  --bg-glass-dark: rgba(11, 17, 32, 0.84);
+  --bg-card-light: #ffffff;
+  --bg-card-dark: #0f172a;
+  --bg-muted-light: #f1f5f9;
+  --bg-muted-dark: #162033;
+  --border-light: rgba(15, 23, 42, 0.11);
+  --border-dark: rgba(148, 163, 184, 0.16);
+  --text-main-light: #0f172a;
+  --text-main-dark: #f8fafc;
+  --text-sub-light: #475569;
+  --text-sub-dark: #94a3b8;
+  --accent-light: #0284c7;
+  --accent-dark: #38bdf8;
+  --track-light: #e2e8f0;
+  --track-dark: #1e293b;
+  --thumb-light: #64748b;
+  --thumb-dark: #64748b;
+
+  --surface-canvas: var(--bg-canvas-light);
+  --surface-glass: var(--bg-glass-light);
+  --surface-card: var(--bg-card-light);
+  --surface-muted: var(--bg-muted-light);
+  --border-subtle: var(--border-light);
+  --text-primary: var(--text-main-light);
+  --text-secondary: var(--text-sub-light);
+  --accent-color: var(--accent-light);
+  --scrollbar-track: var(--track-light);
+  --scrollbar-thumb: var(--thumb-light);
+
+  @media (prefers-color-scheme: dark) {
+    --surface-canvas: var(--bg-canvas-dark);
+    --surface-glass: var(--bg-glass-dark);
+    --surface-card: var(--bg-card-dark);
+    --surface-muted: var(--bg-muted-dark);
+    --border-subtle: var(--border-dark);
+    --text-primary: var(--text-main-dark);
+    --text-secondary: var(--text-sub-dark);
+    --accent-color: var(--accent-dark);
+    --scrollbar-track: var(--track-dark);
+    --scrollbar-thumb: var(--thumb-dark);
+  }
+
+  @supports (color: light-dark(white, black)) {
+    --surface-canvas: light-dark(var(--bg-canvas-light), var(--bg-canvas-dark));
+    --surface-glass: light-dark(var(--bg-glass-light), var(--bg-glass-dark));
+    --surface-card: light-dark(var(--bg-card-light), var(--bg-card-dark));
+    --surface-muted: light-dark(var(--bg-muted-light), var(--bg-muted-dark));
+    --border-subtle: light-dark(var(--border-light), var(--border-dark));
+    --text-primary: light-dark(var(--text-main-light), var(--text-main-dark));
+    --text-secondary: light-dark(var(--text-sub-light), var(--text-sub-dark));
+    --accent-color: light-dark(var(--accent-light), var(--accent-dark));
+    --scrollbar-track: light-dark(var(--track-light), var(--track-dark));
+    --scrollbar-thumb: light-dark(var(--thumb-light), var(--thumb-dark));
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  accent-color: var(--accent-color);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.cockpit-glass {
+  background-color: var(--surface-glass);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: 0 20px 50px -15px rgba(2, 6, 23, 0.25);
+}
+
+.app-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.app-muted {
+  background-color: var(--surface-muted);
+}
+
+.text-sub {
+  color: var(--text-secondary);
+}
+
+.border-hairline {
+  border-color: var(--border-subtle);
+}
+
+/* Accessible tabbed interface indicator (not color alone) */
+[role="tab"] {
+  position: relative;
+}
+
+[role="tab"][aria-selected="true"] {
+  color: var(--accent-color);
+}
+
+[role="tab"][aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--accent-color);
+}
+
+/* Responsive table wrapper with sticky headers */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  max-block-size: min(360px, 52vh);
+  container-type: inline-size;
+}
+
+.table-wrapper table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.table-wrapper thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background-color: var(--surface-muted);
+}
+
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+  background: var(--surface-canvas);
+}
+
+.map-theme-dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(82%);
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background-color: var(--surface-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+}

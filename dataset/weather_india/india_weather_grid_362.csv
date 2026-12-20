@@ -1,0 +1,363 @@
+grid_id,grid_latitude,grid_longitude,region
+1,6.5,94.0,Andaman & Nicobar Islands
+2,7.5,94.0,Andaman & Nicobar Islands
+3,8.5,73.0,Lakshadweep / Arabian Sea Coast
+4,8.5,77.0,Southern India
+5,8.5,78.0,Southern India
+6,8.5,93.0,Andaman & Nicobar Islands
+7,8.5,94.0,Andaman & Nicobar Islands
+8,9.5,76.0,Southern India
+9,9.5,77.0,Southern India
+10,9.5,78.0,Southern India
+11,9.5,79.0,Southern India
+12,9.5,93.0,Andaman & Nicobar Islands
+13,10.5,72.0,Lakshadweep / Arabian Sea Coast
+14,10.5,73.0,Lakshadweep / Arabian Sea Coast
+15,10.5,74.0,Lakshadweep / Arabian Sea Coast
+16,10.5,76.0,Southern India
+17,10.5,77.0,Southern India
+18,10.5,78.0,Southern India
+19,10.5,79.0,Southern India
+20,10.5,80.0,Southern India
+21,10.5,92.0,Andaman & Nicobar Islands
+22,10.5,93.0,Andaman & Nicobar Islands
+23,11.5,72.0,Lakshadweep / Arabian Sea Coast
+24,11.5,73.0,Lakshadweep / Arabian Sea Coast
+25,11.5,76.0,Southern India
+26,11.5,77.0,Southern India
+27,11.5,78.0,Southern India
+28,11.5,79.0,Southern India
+29,11.5,80.0,Southern India
+30,11.5,92.0,Andaman & Nicobar Islands
+31,11.5,93.0,Andaman & Nicobar Islands
+32,12.5,75.0,Western Coast
+33,12.5,76.0,Deccan / South-Central India
+34,12.5,77.0,Deccan / South-Central India
+35,12.5,78.0,Deccan / South-Central India
+36,12.5,79.0,Deccan / South-Central India
+37,12.5,80.0,Deccan / South-Central India
+38,12.5,93.0,Eastern Coast
+39,13.5,75.0,Western Coast
+40,13.5,76.0,Deccan / South-Central India
+41,13.5,77.0,Deccan / South-Central India
+42,13.5,78.0,Deccan / South-Central India
+43,13.5,79.0,Deccan / South-Central India
+44,13.5,80.0,Deccan / South-Central India
+45,13.5,93.0,Eastern Coast
+46,14.5,74.0,Western Coast
+47,14.5,75.0,Western Coast
+48,14.5,76.0,Deccan / South-Central India
+49,14.5,77.0,Deccan / South-Central India
+50,14.5,78.0,Deccan / South-Central India
+51,14.5,79.0,Deccan / South-Central India
+52,14.5,80.0,Deccan / South-Central India
+53,15.5,74.0,Western Coast
+54,15.5,75.0,Western Coast
+55,15.5,76.0,Deccan / South-Central India
+56,15.5,77.0,Deccan / South-Central India
+57,15.5,78.0,Deccan / South-Central India
+58,15.5,79.0,Deccan / South-Central India
+59,15.5,80.0,Deccan / South-Central India
+60,15.5,81.0,Deccan / South-Central India
+61,16.5,73.0,Western Coast
+62,16.5,74.0,Western Coast
+63,16.5,75.0,Western Coast
+64,16.5,76.0,Deccan / South-Central India
+65,16.5,77.0,Deccan / South-Central India
+66,16.5,78.0,Deccan / South-Central India
+67,16.5,79.0,Deccan / South-Central India
+68,16.5,80.0,Deccan / South-Central India
+69,16.5,81.0,Deccan / South-Central India
+70,16.5,82.0,Eastern Coast
+71,17.5,73.0,Western Coast
+72,17.5,74.0,Western Coast
+73,17.5,75.0,Western Coast
+74,17.5,76.0,Deccan / South-Central India
+75,17.5,77.0,Deccan / South-Central India
+76,17.5,78.0,Deccan / South-Central India
+77,17.5,79.0,Deccan / South-Central India
+78,17.5,80.0,Deccan / South-Central India
+79,17.5,81.0,Deccan / South-Central India
+80,17.5,82.0,Eastern Coast
+81,17.5,83.0,Eastern Coast
+82,18.5,73.0,Western Coast
+83,18.5,74.0,Western Coast
+84,18.5,75.0,Western Coast
+85,18.5,76.0,Deccan / South-Central India
+86,18.5,77.0,Deccan / South-Central India
+87,18.5,78.0,Deccan / South-Central India
+88,18.5,79.0,Deccan / South-Central India
+89,18.5,80.0,Deccan / South-Central India
+90,18.5,81.0,Deccan / South-Central India
+91,18.5,82.0,Eastern Coast
+92,18.5,83.0,Eastern Coast
+93,18.5,84.0,Eastern Coast
+94,19.5,73.0,Western India
+95,19.5,74.0,Western India
+96,19.5,75.0,Central India
+97,19.5,76.0,Central India
+98,19.5,77.0,Central India
+99,19.5,78.0,Central India
+100,19.5,79.0,Central India
+101,19.5,80.0,Central India
+102,19.5,81.0,Central India
+103,19.5,82.0,Central India
+104,19.5,83.0,Central India
+105,19.5,84.0,Eastern India
+106,19.5,85.0,Eastern India
+107,19.5,86.0,Eastern India
+108,20.5,71.0,Western India
+109,20.5,73.0,Western India
+110,20.5,74.0,Western India
+111,20.5,75.0,Central India
+112,20.5,76.0,Central India
+113,20.5,77.0,Central India
+114,20.5,78.0,Central India
+115,20.5,79.0,Central India
+116,20.5,80.0,Central India
+117,20.5,81.0,Central India
+118,20.5,82.0,Central India
+119,20.5,83.0,Central India
+120,20.5,84.0,Eastern India
+121,20.5,85.0,Eastern India
+122,20.5,86.0,Eastern India
+123,20.5,87.0,Eastern India
+124,21.5,70.0,Western India
+125,21.5,71.0,Western India
+126,21.5,72.0,Western India
+127,21.5,73.0,Western India
+128,21.5,74.0,Western India
+129,21.5,75.0,Central India
+130,21.5,76.0,Central India
+131,21.5,77.0,Central India
+132,21.5,78.0,Central India
+133,21.5,79.0,Central India
+134,21.5,80.0,Central India
+135,21.5,81.0,Central India
+136,21.5,82.0,Central India
+137,21.5,83.0,Central India
+138,21.5,84.0,Eastern India
+139,21.5,85.0,Eastern India
+140,21.5,86.0,Eastern India
+141,21.5,87.0,Eastern India
+142,21.5,88.0,Eastern India
+143,21.5,89.0,Eastern India
+144,22.5,69.0,Western India
+145,22.5,70.0,Western India
+146,22.5,71.0,Western India
+147,22.5,72.0,Western India
+148,22.5,73.0,Western India
+149,22.5,74.0,Western India
+150,22.5,75.0,Central India
+151,22.5,76.0,Central India
+152,22.5,77.0,Central India
+153,22.5,78.0,Central India
+154,22.5,79.0,Central India
+155,22.5,80.0,Central India
+156,22.5,81.0,Central India
+157,22.5,82.0,Central India
+158,22.5,83.0,Central India
+159,22.5,84.0,Eastern India
+160,22.5,85.0,Eastern India
+161,22.5,86.0,Eastern India
+162,22.5,87.0,Eastern India
+163,22.5,88.0,Eastern India
+164,22.5,89.0,Eastern India
+165,22.5,93.0,Eastern India
+166,23.5,68.0,Western India
+167,23.5,69.0,Western India
+168,23.5,70.0,Western India
+169,23.5,71.0,Western India
+170,23.5,72.0,Western India
+171,23.5,73.0,Western India
+172,23.5,74.0,Western India
+173,23.5,75.0,Central India
+174,23.5,76.0,Central India
+175,23.5,77.0,Central India
+176,23.5,78.0,Central India
+177,23.5,79.0,Central India
+178,23.5,80.0,Central India
+179,23.5,81.0,Central India
+180,23.5,82.0,Central India
+181,23.5,83.0,Central India
+182,23.5,84.0,Eastern India
+183,23.5,85.0,Eastern India
+184,23.5,86.0,Eastern India
+185,23.5,87.0,Eastern India
+186,23.5,88.0,Eastern India
+187,23.5,89.0,Eastern India
+188,23.5,91.0,Eastern India
+189,23.5,92.0,Eastern India
+190,23.5,93.0,Eastern India
+191,23.5,94.0,Eastern India
+192,24.5,69.0,Northern India
+193,24.5,70.0,Northern India
+194,24.5,71.0,Northern India
+195,24.5,72.0,Northern India
+196,24.5,73.0,Northern India
+197,24.5,74.0,Northern India
+198,24.5,75.0,Northern India
+199,24.5,76.0,Northern India
+200,24.5,77.0,Northern India
+201,24.5,78.0,Northern India
+202,24.5,79.0,Northern India
+203,24.5,80.0,Northern India
+204,24.5,81.0,Northern India
+205,24.5,82.0,Eastern / Gangetic Plain
+206,24.5,83.0,Eastern / Gangetic Plain
+207,24.5,84.0,Eastern / Gangetic Plain
+208,24.5,85.0,Eastern / Gangetic Plain
+209,24.5,86.0,Eastern / Gangetic Plain
+210,24.5,87.0,Eastern / Gangetic Plain
+211,24.5,88.0,Northeastern India
+212,24.5,89.0,Northeastern India
+213,24.5,92.0,Northeastern India
+214,24.5,93.0,Northeastern India
+215,24.5,94.0,Northeastern India
+216,25.5,70.0,Northern India
+217,25.5,71.0,Northern India
+218,25.5,72.0,Northern India
+219,25.5,73.0,Northern India
+220,25.5,74.0,Northern India
+221,25.5,75.0,Northern India
+222,25.5,76.0,Northern India
+223,25.5,77.0,Northern India
+224,25.5,78.0,Northern India
+225,25.5,79.0,Northern India
+226,25.5,80.0,Northern India
+227,25.5,81.0,Northern India
+228,25.5,82.0,Eastern / Gangetic Plain
+229,25.5,83.0,Eastern / Gangetic Plain
+230,25.5,84.0,Eastern / Gangetic Plain
+231,25.5,85.0,Eastern / Gangetic Plain
+232,25.5,86.0,Eastern / Gangetic Plain
+233,25.5,87.0,Eastern / Gangetic Plain
+234,25.5,88.0,Northeastern India
+235,25.5,89.0,Northeastern India
+236,25.5,90.0,Northeastern India
+237,25.5,91.0,Northeastern India
+238,25.5,92.0,Northeastern India
+239,25.5,93.0,Northeastern India
+240,25.5,94.0,Northeastern India
+241,25.5,95.0,Northeastern India
+242,26.5,70.0,Northern India
+243,26.5,71.0,Northern India
+244,26.5,72.0,Northern India
+245,26.5,73.0,Northern India
+246,26.5,74.0,Northern India
+247,26.5,75.0,Northern India
+248,26.5,76.0,Northern India
+249,26.5,77.0,Northern India
+250,26.5,78.0,Northern India
+251,26.5,79.0,Northern India
+252,26.5,80.0,Northern India
+253,26.5,81.0,Northern India
+254,26.5,82.0,Eastern / Gangetic Plain
+255,26.5,83.0,Eastern / Gangetic Plain
+256,26.5,84.0,Eastern / Gangetic Plain
+257,26.5,85.0,Eastern / Gangetic Plain
+258,26.5,86.0,Eastern / Gangetic Plain
+259,26.5,87.0,Eastern / Gangetic Plain
+260,26.5,88.0,Northeastern India
+261,26.5,89.0,Northeastern India
+262,26.5,90.0,Northeastern India
+263,26.5,91.0,Northeastern India
+264,26.5,92.0,Northeastern India
+265,26.5,93.0,Northeastern India
+266,26.5,94.0,Northeastern India
+267,26.5,95.0,Northeastern India
+268,27.5,70.0,Northern India
+269,27.5,71.0,Northern India
+270,27.5,72.0,Northern India
+271,27.5,73.0,Northern India
+272,27.5,74.0,Northern India
+273,27.5,75.0,Northern India
+274,27.5,76.0,Northern India
+275,27.5,77.0,Northern India
+276,27.5,78.0,Northern India
+277,27.5,79.0,Northern India
+278,27.5,80.0,Northern India
+279,27.5,81.0,Northern India
+280,27.5,82.0,Eastern / Gangetic Plain
+281,27.5,83.0,Eastern / Gangetic Plain
+282,27.5,84.0,Eastern / Gangetic Plain
+283,27.5,85.0,Eastern / Gangetic Plain
+284,27.5,88.0,Northeastern India
+285,27.5,89.0,Northeastern India
+286,27.5,92.0,Northeastern India
+287,27.5,93.0,Northeastern India
+288,27.5,94.0,Northeastern India
+289,27.5,95.0,Northeastern India
+290,27.5,96.0,Northeastern India
+291,27.5,97.0,Northeastern India
+292,28.5,72.0,Northern India
+293,28.5,73.0,Northern India
+294,28.5,74.0,Northern India
+295,28.5,75.0,Northern India
+296,28.5,76.0,Northern India
+297,28.5,77.0,Northern India
+298,28.5,78.0,Northern India
+299,28.5,79.0,Northern India
+300,28.5,80.0,Northern India
+301,28.5,81.0,Northern India
+302,28.5,93.0,Northeastern India
+303,28.5,94.0,Northeastern India
+304,28.5,95.0,Northeastern India
+305,28.5,96.0,Northeastern India
+306,28.5,97.0,Northeastern India
+307,29.5,73.0,Northern India
+308,29.5,74.0,Northern India
+309,29.5,75.0,Northern India
+310,29.5,76.0,Northern India
+311,29.5,77.0,Northern India
+312,29.5,78.0,Northern India
+313,29.5,79.0,Northern India
+314,29.5,80.0,Northern India
+315,29.5,95.0,Northeastern India
+316,29.5,96.0,Northeastern India
+317,30.5,74.0,Himalayan / Northern Border
+318,30.5,75.0,Himalayan / Northern Border
+319,30.5,76.0,Himalayan / Northern Border
+320,30.5,77.0,Himalayan / Northern Border
+321,30.5,78.0,Himalayan / Northern Border
+322,30.5,79.0,Himalayan / Northern Border
+323,30.5,80.0,Himalayan / Northern Border
+324,30.5,81.0,Himalayan / Northern Border
+325,31.5,75.0,Himalayan / Northern Border
+326,31.5,76.0,Himalayan / Northern Border
+327,31.5,77.0,Himalayan / Northern Border
+328,31.5,78.0,Himalayan / Northern Border
+329,31.5,79.0,Himalayan / Northern Border
+330,32.5,74.0,Himalayan / Northern Border
+331,32.5,75.0,Himalayan / Northern Border
+332,32.5,76.0,Himalayan / Northern Border
+333,32.5,77.0,Himalayan / Northern Border
+334,32.5,78.0,Himalayan / Northern Border
+335,32.5,79.0,Himalayan / Northern Border
+336,32.5,80.0,Himalayan / Northern Border
+337,33.5,74.0,Himalayan / Northern Border
+338,33.5,75.0,Himalayan / Northern Border
+339,33.5,76.0,Himalayan / Northern Border
+340,33.5,77.0,Himalayan / Northern Border
+341,33.5,78.0,Himalayan / Northern Border
+342,33.5,79.0,Himalayan / Northern Border
+343,34.5,73.0,Himalayan / Northern Border
+344,34.5,74.0,Himalayan / Northern Border
+345,34.5,75.0,Himalayan / Northern Border
+346,34.5,76.0,Himalayan / Northern Border
+347,34.5,77.0,Himalayan / Northern Border
+348,34.5,78.0,Himalayan / Northern Border
+349,34.5,79.0,Himalayan / Northern Border
+350,34.5,80.0,Himalayan / Northern Border
+351,35.5,73.0,Himalayan / Northern Border
+352,35.5,74.0,Himalayan / Northern Border
+353,35.5,75.0,Himalayan / Northern Border
+354,35.5,76.0,Himalayan / Northern Border
+355,35.5,77.0,Himalayan / Northern Border
+356,35.5,78.0,Himalayan / Northern Border
+357,35.5,79.0,Himalayan / Northern Border
+358,35.5,80.0,Himalayan / Northern Border
+359,36.5,73.0,Himalayan / Northern Border
+360,36.5,74.0,Himalayan / Northern Border
+361,36.5,75.0,Himalayan / Northern Border
+362,36.5,76.0,Himalayan / Northern Border

@@ -1,0 +1,34 @@
+======================================================================
+SAFEROUTE AI - PHASE 10: INDIA-WIDE WEATHER COVERAGE REPORT
+======================================================================
+Planned India Land Grid Points : 362
+Downloaded Grid Points         : 362
+Total Hourly Rows              : 825,360
+Time Range                     : 2026-09-18 00:00:00 to 2026-12-21 23:00:00
+Unique Hourly Timestamps       : 2,280
+Output Parquet                 : D:\SafeRouteAi\dataset\weather_india\india_weather_nationwide.parquet
+
+Latitude Band Coverage:
+                     latitude_band  minimum_latitude  maximum_latitude  weather_grid_points
+                    Southern India               6.0              12.0                   31
+               South-Central India              12.0              19.0                   62
+                     Central India              19.0              24.0                   98
+                    Northern India              24.0              30.0                  125
+Himalayan / Northern Border Region              30.0              38.0                   46
+
+Regional Coverage:
+                         region  weather_grid_points
+                 Northern India                   67
+    Himalayan / Northern Border                   46
+                  Central India                   45
+   Deccan / South-Central India                   39
+             Northeastern India                   36
+                  Eastern India                   30
+                  Western India                   23
+       Eastern / Gangetic Plain                   22
+                 Southern India                   16
+                  Western Coast                   15
+      Andaman & Nicobar Islands                    9
+                  Eastern Coast                    8
+Lakshadweep / Arabian Sea Coast                    6
+======================================================================

@@ -1,0 +1,15 @@
+requests
+pandas
+numpy
+scipy
+geopandas
+shapely
+pyproj
+pyarrow
+pyrosm
+networkx
+osmium
+fastapi
+uvicorn
+pydantic
+httpx

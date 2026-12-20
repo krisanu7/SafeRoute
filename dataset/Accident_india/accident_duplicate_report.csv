@@ -1,0 +1,7 @@
+duplicate_check,duplicate_count
+Exact full-row duplicates,0
+Duplicate Accident_Index,0
+"Duplicate (latitude, longitude)",0
+"Duplicate (latitude, longitude, Date)",0
+"Duplicate (latitude, longitude, Date, Time)",0
+"Duplicate metadata signature (Date, Time, District, Speed_limit, Severity, Vehicles, Casualties)",69

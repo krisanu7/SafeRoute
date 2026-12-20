@@ -1,0 +1,14 @@
+======================================================================
+SAFEROUTE AI - PHASE 9: ACCIDENT RISK INTEGRATION REPORT
+======================================================================
+Validated Accidents Input     : 59,567
+India Road Edges              : 1,385,036
+Max Snapping Threshold        : 500 m
+Snapped <= 100 m              : 12,379 (20.78%)
+Snapped <= 250 m              : 31,240 (52.45%)
+Snapped <= 500 m (Integrated) : 45,962 (77.16%)
+Road Edges with >=1 Accident  : 16,049
+Mean Accident Risk (Affected) : 42.83
+Output Parquet                : D:\SafeRouteAi\dataset\road_network\india_road_accident_risk.parquet
+Hotspots Summary CSV          : D:\SafeRouteAi\dataset\Accident_india\accident_hotspots_summary.csv
+======================================================================

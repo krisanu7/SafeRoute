@@ -1,0 +1,22 @@
+======================================================================
+SAFEROUTE AI - PHASE 12: FINAL RISK INTEGRATION REPORT
+======================================================================
+Formula: FinalRisk = 0.45*Static + 0.3*Accident + 0.25*Weather
+Total Integrated Edges     : 1,385,036
+Latest Weather Timestamp   : 2026-12-21 23:00:00
+Mean Static Risk           : 28.44
+Mean Accident Risk (All)   : 0.50
+Mean Latest Weather Risk   : 6.24
+Mean Seasonal Weather Risk : 5.80
+Mean Final Risk Score      : 14.51
+Max Final Risk Score       : 47.26
+
+Final Risk Level Distribution:
+final_risk_level
+Low       1370665
+Medium      14309
+High           62
+
+Final Risk Parquet : D:\SafeRouteAi\dataset\road_network\india_final_road_risk.parquet
+Routing Graph NPZ  : D:\SafeRouteAi\dataset\road_network\india_routing_graph_integrated.npz
+======================================================================

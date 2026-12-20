@@ -1,0 +1,24 @@
+# Python environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Frontend build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Temp & scratch caches
+temp/
+dataset/weather_india/batches_v2/
+
+# Large OSM PBF & regenerable >50MB binary datasets (exceed GitHub 100MB limit)
+dataset/OpenStreetMap/*.osm.pbf
+dataset/OpenStreetMap/*.pbf
+dataset/road_network/india_road_edges.parquet
+dataset/road_network/india_final_road_risk.parquet
+dataset/road_network/india_road_risk.parquet
+dataset/road_network/india_road_nodes.parquet
+dataset/road_network/india_routing_graph.npz

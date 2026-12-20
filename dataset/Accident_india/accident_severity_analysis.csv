@@ -1,0 +1,4 @@
+severity_code,severity_label,severity_weight,accident_count,avg_casualties,max_casualties,avg_vehicles,avg_speed_limit_raw,urban_pct,percentage
+1,Fatal,5.0,634,1.855,13.0,1.653,42.224,59.937,1.06
+2,Serious,2.5,7293,1.419,17.0,1.636,36.173,77.321,12.24
+3,Slight,1.0,51640,1.299,23.0,1.861,34.706,82.792,86.69
